@@ -2,9 +2,6 @@
 
 **An intelligent job/internship discovery platform for students with AI resume analysis and smart job recommendations.**
 
-![Node.js](https://img.shields.io/badge/Node.js-v18+-green)
-![React](https://img.shields.io/badge/React-18+-blue)
-
 
 ---
 
@@ -205,5 +202,6 @@ Traditional job search platforms face several challenges, including:
 
 ---
 Empowering job seekers and recruiters – **Engineer’s Depot** is the future of job search and hiring!
+
 
 
